@@ -1,0 +1,55 @@
+<!-- 
+    Auteur : Venance Kaou
+    Projet : Calculatrice
+    Date : Avril 2026
+-->
+
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculatrice - Venance Kaou</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="calculator">
+      <div class="calc-header">
+        <span class="calc-label">Calculatrice - Venance Kaou</span>
+      </div>
+
+      <!-- Écran d'affichage -->
+      <div class="display">
+        <span id="expression"></span>
+        <span id="result">0</span>
+      </div>
+
+      <!-- Champs de saisie -->
+      <div class="inputs">
+        <div class="field">
+          <label for="num1">Nombre A</label>
+          <input type="number" id="num1" placeholder="ex: 12" />
+        </div>
+        <div class="field">
+          <label for="num2">Nombre B</label>
+          <input type="number" id="num2" placeholder="ex: 4" />
+        </div>
+      </div>
+
+      <!-- Boutons d'opération -->
+      <div class="operations">
+        <button class="btn-op" data-op="+">+</button>
+        <button class="btn-op" data-op="-">-</button>
+        <button class="btn-op" data-op="x">x</button>
+        <button class="btn-op" data-op="÷">÷</button>
+      </div>
+
+      <!-- Bouton reset -->
+      <button id="btn-reset">Réinitialiser</button>
+
+      <!-- Message d'erreur -->
+      <p id="error-msg"></p>
+    </div>
+  </body>
+</html>
